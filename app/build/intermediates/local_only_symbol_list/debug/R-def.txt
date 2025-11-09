@@ -1,0 +1,36 @@
+R_DEF: Internal format may change without notice
+local
+color colorAccent
+color colorPrimary
+color colorPrimaryDark
+color list_bg
+drawable ic_notification
+drawable log_item_bg
+id button_add
+id button_refresh
+id button_trusted
+id container
+id edit_name
+id edit_number
+id log_sub
+id log_title
+id recycler_logs
+id switch_monitor
+id text_trusted
+id toolbar_main
+layout activity_main
+layout activity_trusted
+layout fragment_home
+layout item_log
+mipmap ic_launcher
+string add_contact
+string add_trusted_contact
+string app_name
+string enable_monitoring
+string name_optional
+string phone_number
+string recent_activity
+string refresh_logs
+string trusted_contacts
+string your_trusted_contacts
+style AppTheme
